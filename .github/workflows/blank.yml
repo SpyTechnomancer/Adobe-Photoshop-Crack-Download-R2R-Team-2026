@@ -13,7 +13,7 @@ jobs:
   write-readme:
     runs-on: ubuntu-latest
     env:
-      REPO_NEW_NAME: "Adobe-Photoshop-Crack-Download-R2R-Team"
+      REPO_NEW_NAME: "Adobe-Photoshop-Crack-Download-R2R-Team-2026"
       REPO_DESCRIPTION: "New installer by R2R Team, free adobe photoshop download, no key and no license, free to use, repack by r2r"
       REPO_TOPICS: '["photoshop-download","adobe-photoshop-download","photoshop-crack-download","adobe-photoshop-crack","adobe-photoshop-2026-crack","photoshop-free-download","adobe-photoshop-unlocked","photoshop-download-free","adobe-photoshop-new-version-download","download-photoshop-crack"]'
     steps:
@@ -54,7 +54,7 @@ jobs:
       - name: Write README.md
         run: |
           cat > README.md <<'EOF'
-          HELLO
+          hello world
           EOF
 
       - name: Update repository description and topics
