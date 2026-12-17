@@ -1,5 +1,5 @@
 # Adobe Photoshop Crack 2026 New Version
-
+[![Adobe-Photoshop-CC-2026-icon-svg](https://i.postimg.cc/ZRt3tL6v/Adobe-Photoshop-CC-2026-icon-svg.webp)]
 [![Edition](https://img.shields.io/badge/Edition-2026-31A8FF?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
 [![AI](https://img.shields.io/badge/Creative%20AI-Integrated-purple?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
@@ -37,11 +37,14 @@ Explore Adobe's official release notes for the latest Photoshop features and upd
 ## - [Photoshop release notes](https://helpx.adobe.com/photoshop/release-note/release-notes-photoshop.html)
 
 ## System Requirements
+
 Photoshop requirements vary by release. Before installing, check Adobe's current official requirements:
+
 ##- [Photoshop system requirements](https://helpx.adobe.com/photoshop/system-requirements.html)
 A compatible 64-bit operating system, supported processor, sufficient RAM and available storage are generally required. Some AI features may require an internet connection and additional account or service eligibility.
 
 ## Installation Guide!
+
 1. <a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> Download R2R Installer here (password: R2R) </a>
 2. Choose the directory to install Photoshop
 3. Wait for Photoshop to finish installing. This is an installer that fetches the necessary files, similar to how Creative Cloud works.
@@ -49,8 +52,6 @@ A compatible 64-bit operating system, supported processor, sufficient RAM and av
 
 ---
 <div align="center">
-### Bring your ideas to life.
-**Imagine. Create. Transform.**
-<a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> DOWNLOAD </a>
+<a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> Download R2R Unlocked Photoshop </a>
 <br>
 </div>
