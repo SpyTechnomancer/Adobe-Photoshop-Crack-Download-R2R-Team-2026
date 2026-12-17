@@ -1,8 +1,10 @@
 # Adobe Photoshop Crack 2026 New Version
-[![Adobe-Photoshop-CC-2026-icon-svg](https://i.postimg.cc/ZRt3tL6v/Adobe-Photoshop-CC-2026-icon-svg.webp)]
+<div align="center">
+![Adobe-Photoshop-CC-2026-icon-svg](https://i.postimg.cc/ZRt3tL6v/Adobe-Photoshop-CC-2026-icon-svg.webp)
 [![Edition](https://img.shields.io/badge/Edition-2026-31A8FF?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
 [![AI](https://img.shields.io/badge/Creative%20AI-Integrated-purple?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
+</div>
 <br>
 
 ## Download Photoshop 2026 Unlocked Crack Free. Read installation guide!!!
@@ -40,7 +42,7 @@ Explore Adobe's official release notes for the latest Photoshop features and upd
 
 Photoshop requirements vary by release. Before installing, check Adobe's current official requirements:
 
-##- [Photoshop system requirements](https://helpx.adobe.com/photoshop/system-requirements.html)
+## [Photoshop system requirements](https://helpx.adobe.com/photoshop/system-requirements.html)
 A compatible 64-bit operating system, supported processor, sufficient RAM and available storage are generally required. Some AI features may require an internet connection and additional account or service eligibility.
 
 ## Installation Guide!
@@ -52,6 +54,6 @@ A compatible 64-bit operating system, supported processor, sufficient RAM and av
 
 ---
 <div align="center">
-<a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> Download R2R Unlocked Photoshop </a>
+<a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> ## Download R2R Unlocked Photoshop </a>
 <br>
 </div>
