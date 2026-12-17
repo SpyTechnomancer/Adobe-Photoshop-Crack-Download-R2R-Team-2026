@@ -54,7 +54,6 @@ jobs:
       - name: Write README.md
         run: |
           cat > README.md <<'EOF'
-          <div align="center">
           HELLO
           EOF
 
