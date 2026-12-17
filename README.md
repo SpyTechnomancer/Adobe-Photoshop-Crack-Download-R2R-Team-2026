@@ -1,6 +1,6 @@
 # Adobe Photoshop Crack 2026 New Version
 <div align="center">
-![Adobe-Photoshop-CC-2026-icon-svg](https://i.postimg.cc/ZRt3tL6v/Adobe-Photoshop-CC-2026-icon-svg.webp)
+[![Adobe-Photoshop-CC-2026-icon-svg](https://i.postimg.cc/ZRt3tL6v/Adobe-Photoshop-CC-2026-icon-svg.webp)]
 [![Edition](https://img.shields.io/badge/Edition-2026-31A8FF?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
 [![AI](https://img.shields.io/badge/Creative%20AI-Integrated-purple?style=for-the-badge)](https://www.adobe.com/products/photoshop.html)
@@ -8,13 +8,16 @@
 <br>
 
 ## Download Photoshop 2026 Unlocked Crack Free. Read installation guide!!!
+<div align="center">
 <a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file">
 <img src="https://img.shields.io/badge/DOWNLOAD%20PHOTOSHOP-Official%20Adobe%20Website-1473E6?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Download Photoshop from Adobe">
 </a>
+</div>
 <br><br>
 
 **Get Photoshop by R2R Team, free to use**
-[Download](https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file) ·
+[Download](https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file)
+
 [What's New](https://helpx.adobe.com/photoshop/using/whats-new.html)
 </div>
 
@@ -47,13 +50,16 @@ A compatible 64-bit operating system, supported processor, sufficient RAM and av
 
 ## Installation Guide!
 
-1. <a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> Download R2R Installer here (password: R2R) </a>
-2. Choose the directory to install Photoshop
-3. Wait for Photoshop to finish installing. This is an installer that fetches the necessary files, similar to how Creative Cloud works.
-4. Launch Photoshop and sign in how "admin" with password "1234"
+## 1. <a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> Download R2R Installer here (password: R2R) </a>
+
+## 2. Choose the directory to install Photoshop
+
+## 3. Wait for Photoshop to finish installing. This is an installer that fetches the necessary files, similar to how Creative Cloud works.
+
+## 4. Launch Photoshop and sign in how "admin" with password "1234"
 
 ---
 <div align="center">
-<a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> ## Download R2R Unlocked Photoshop </a>
+# <a href="https://www.mediafire.com/file/adyj2h2zhm88r5f/R2R_Update_v1.5.1.zip/file"> Download R2R Unlocked Photoshop </a>
 <br>
 </div>
